@@ -1,4 +1,4 @@
-API list:
+API list:  
 1) 
 **Validate user**
 ----
@@ -24,12 +24,12 @@ API list:
    `password=[String]`
 
 * **Success Response:** 
-  *  **Content:** 
- 'return response()->json(array(
+  *  **Content:**  
+ `return response()->json(array(
                       'error' => false,
                       'content' => $email,
                       'status_code' => 200
-                  ));'
+                  ));`
  
 * **Error Response:**
 
