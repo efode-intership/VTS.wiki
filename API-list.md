@@ -40,7 +40,7 @@ API v1 list:
                 'content' => null,
                 'status_code' => 404
             ));`
-2) 
+2)
 **Get user info by Id**
 ----
   Get user information by user id.
