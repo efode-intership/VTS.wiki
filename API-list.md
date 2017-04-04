@@ -1,5 +1,5 @@
 API v1 list:  
-[USER GROUP]   
+# [USER GROUP]   
 **1) Validate user**
 ----
   Check if user's email/password is valid or not.
@@ -75,4 +75,45 @@ API v1 list:
                 'error' => true,
                 'content' => null,
                 'status_code' => 404
+            ));`  
+
+# [SCHEDULE GROUP]
+**1) Get Schedule by id**
+----
+  Get schedule by schedule's id
+
+* **URL**
+
+  /api/v1/schedule/{id}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `id=[Integer]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $scheduleInfo,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => null,
+                'status_code' => 404
             ));`
+ 
