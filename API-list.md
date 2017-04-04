@@ -27,7 +27,7 @@ API v1 list:
   *  **Content:**  
  `return response()->json(array(
                       'error' => false,
-                      'content' => $email,
+                      'content' => $userInfo,
                       'status_code' => 200
                   ));`
  
