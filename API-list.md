@@ -1,7 +1,6 @@
 API v1 list:  
-[USER GROUP]  
-1) 
-**Validate user**
+[USER GROUP]   
+**1) Validate user**
 ----
   Check if user's email/password is valid or not.
 
@@ -40,8 +39,8 @@ API v1 list:
                 'content' => null,
                 'status_code' => 404
             ));`
-2)
-**Get user info by Id**
+ 
+**2) Get user info by Id**
 ----
   Get user information by user id.
 
