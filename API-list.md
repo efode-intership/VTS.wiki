@@ -115,7 +115,8 @@ API v1 list:
                 'error' => true,
                 'content' => null,
                 'status_code' => 404
-            ));`
+            ));`  
+
 **2) Get Schedule list by user's id**
 ----
   Get schedule list by user's id
