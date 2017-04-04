@@ -1,5 +1,5 @@
 # URL
-http://192.168.1.16/web_app/public/validateUser
+http://192.168.1.16/web_app/public/api/v1/validateUser
 # Method
 ##POST
 
