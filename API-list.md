@@ -6,7 +6,7 @@ API v1 list:
 
 * **URL**
 
-  /api/v1/validateUser
+  /api/v1/user/validate
 
 * **Method:**
 
