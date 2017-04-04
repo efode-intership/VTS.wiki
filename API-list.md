@@ -20,7 +20,7 @@ API list:
 
   **Required:**
  
-   `email=[String]`
+   `email=[String]`  
    `password=[String]`
 
 * **Success Response:** 
