@@ -2,7 +2,7 @@ API list:
 1) 
 **Validate user**
 ----
-  Check if email/password is valid or not.
+  Check if user's email/password is valid or not.
 
 * **URL**
 
