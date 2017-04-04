@@ -116,4 +116,42 @@ API v1 list:
                 'content' => null,
                 'status_code' => 404
             ));`
+**2) Get Schedule list by user's id**
+----
+  Get schedule list by user's id
+
+* **URL**
+
+  /api/v1/schedule/user/{userId}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `userId=[Integer]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $scheduleList,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => null,
+                'status_code' => 404
+            ));`
  
