@@ -1,4 +1,5 @@
 API v1 list:  
+[USER GROUP]  
 1) 
 **Validate user**
 ----
@@ -28,6 +29,43 @@ API v1 list:
  `return response()->json(array(
                       'error' => false,
                       'content' => $email,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => null,
+                'status_code' => 404
+            ));`
+2) 
+**Get user info by Id**
+----
+  Get user information by user id.
+
+* **URL**
+
+  /api/v1/user/{id}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+   **Required:**
+   `id=[Integer]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $userInfo,
                       'status_code' => 200
                   ));`
  
