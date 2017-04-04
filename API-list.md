@@ -1,4 +1,4 @@
-API list:  
+API v1 list:  
 1) 
 **Validate user**
 ----
@@ -6,7 +6,7 @@ API list:
 
 * **URL**
 
-  /validateUser
+  /api/v1/validateUser
 
 * **Method:**
 
