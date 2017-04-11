@@ -182,7 +182,7 @@ API v1 list:
   *  **Content:**  
  `return response()->json(array(
                       'error' => false,
-                      'content' => 'Correct',
+                      'content' => array('reset_password_token' => $user->reset_password_token),
                       'status_code' => 200
                   ));`
  
@@ -217,6 +217,7 @@ API v1 list:
  
    `email=[String]`  
    `newPassword=[String]` 
+   `resetPasswordToken=[String]` 
 
 * **Success Response:** 
   *  **Content:**  
