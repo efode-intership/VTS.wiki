@@ -116,6 +116,45 @@ API v1 list:
                 'status_code' => 404
             ));`  
 
+**4) Forgot password**
+----
+  Forgot password.
+
+* **URL**
+
+  /api/v1/user/forgotPassword
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required:**
+ 
+   `email=[String]`  
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'SMS has been sent!',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => null,
+                'status_code' => 404
+            ));`
+ 
 # [SCHEDULE GROUP]
 **1) Get Schedule by id**
 ----
