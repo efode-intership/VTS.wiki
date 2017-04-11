@@ -155,6 +155,46 @@ API v1 list:
                 'status_code' => 404
             ));`
  
+**5) Check reset password code**
+----
+  Check if inputted reset password is correct or not.
+
+* **URL**
+
+  /api/v1/user/checkResetCode
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required:**
+ 
+   `email=[String]`  
+   `confirmCode=[String]` 
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'Correct',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Wrong',
+                'status_code' => 404
+            ));`
+ 
 # [SCHEDULE GROUP]
 **1) Get Schedule by id**
 ----
