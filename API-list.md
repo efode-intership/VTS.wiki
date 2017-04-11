@@ -195,6 +195,46 @@ API v1 list:
                 'status_code' => 404
             ));`
  
+**5) Set new password for user**
+----
+  Set new password for user after password reseted.
+
+* **URL**
+
+  /api/v1/user/newPassword
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required:**
+ 
+   `email=[String]`  
+   `newPassword=[String]` 
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'Succeeded',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Failed',
+                'status_code' => 404
+            ));`
+ 
 # [SCHEDULE GROUP]
 **1) Get Schedule by id**
 ----
