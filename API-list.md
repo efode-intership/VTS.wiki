@@ -151,7 +151,7 @@ API v1 list:
   * **Content:**  
   `return response()->json(array(
                 'error' => true,
-                'content' => null,
+                'content' => 'This email does not exist!',
                 'status_code' => 404
             ));`
  
