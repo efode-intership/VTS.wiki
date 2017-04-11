@@ -46,7 +46,7 @@ API v1 list:
 
 * **URL**
 
-  /api/v1/user/{id}
+  /api/v1/user/view/{id}
 
 * **Method:**
 
