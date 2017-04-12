@@ -315,3 +315,84 @@ API v1 list:
                 'status_code' => 404
             ));`
  
+# [WARNING GROUP]
+**1) Get warning type list**
+----
+  Get warning type list
+
+* **URL**
+
+  /api/v1/warningTypes
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+ 
+   None
+
+* **Data Params**
+
+  None
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $warningTypeList,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => null,
+                'status_code' => 404
+            ));`  
+
+**2) Create warning**
+----
+  Create new warning
+
+* **URL**
+
+  /api/v1/warning/create
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+   **Required:**
+  `userId=[Integer]`
+  `warningTypeId=[Integer]`
+  `locationLat=[Double]`
+  `locationLong=[Double]`
+  `description=[String]`
+  `startTime=[Timestamp]`
+  `endTime=[Timestamp]`
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $createdWarning,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => "Failed",
+                'status_code' => 404
+            ));`
