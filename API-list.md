@@ -313,8 +313,160 @@ API v1 list:
                 'error' => true,
                 'content' => null,
                 'status_code' => 404
-            ));`
+            ));`  
  
+**3) Get user incoming schedule**
+----
+  Get user incoming schedule by user's id
+
+* **URL**
+
+  /api/v1/schedule/incoming/user/{userId}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `userId=[Integer]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $schedule,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => null,
+                'status_code' => 404
+            ));`  
+
+**4) Start schedule**
+----
+  Start schedule.
+
+* **URL**
+
+  /api/v1/schedule/start
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required**
+  `scheduleId=[Integer]`
+  `deviceId=[String]`
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'Succeeded',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Failed',
+                'status_code' => 404
+            ));`  
+
+**5) Complete schedule**
+----
+  Complete schedule
+
+* **URL**
+
+  /api/v1/schedule/complete
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required**
+  `scheduleId=[Integer]`
+  `deviceId=[String]`
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'Succeeded',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Failed',
+                'status_code' => 404
+            ));`  
+
+**5) Cancel started schedule**
+----
+  Cancel started schedule.
+
+* **URL**
+
+  /api/v1/schedule/cancel
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required**
+  `scheduleId=[Integer]`
+  `deviceId=[String]`
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'Succeeded',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Failed',
+                'status_code' => 404
+            ));`  
 # [WARNING GROUP]
 **1) Get warning type list**
 ----
