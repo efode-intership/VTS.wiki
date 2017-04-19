@@ -467,6 +467,50 @@ API v1 list:
                 'content' => 'Failed',
                 'status_code' => 404
             ));`  
+
+**6) Insert schedule active**
+----
+  Insert schedule active data
+
+* **URL**
+
+  /api/v1/scheduleActive/insert
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+  **Required:**
+ 
+   `scheduleId=[Integer]`
+   `locationLat=[Double]`
+   `locationLong=[Double]`
+   `speed=[Double]`
+   `deviceId=[String]`
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => 'Succeeded',
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Failed',
+                'status_code' => 404
+            ));`  
+
 # [WARNING GROUP]
 **1) Get warning type list**
 ----
