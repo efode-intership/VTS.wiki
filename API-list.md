@@ -430,7 +430,7 @@ API v1 list:
                 'status_code' => 404
             ));`  
 
-**5) Cancel started schedule**
+**6) Cancel started schedule**
 ----
   Cancel started schedule.
 
@@ -468,7 +468,7 @@ API v1 list:
                 'status_code' => 404
             ));`  
 
-**6) Insert schedule active**
+**7) Insert schedule active**
 ----
   Insert schedule active data
 
@@ -510,6 +510,49 @@ API v1 list:
                 'content' => 'Failed',
                 'status_code' => 404
             ));`  
+
+**8) Get vehicle nearby**
+----
+  Get vehicle nearby.
+
+* **URL**
+
+  /api/v1/vehicle/nearby/{locationLat}/{locationLong}/{distance}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `locationLat=[Double]`
+   `locationLong=[Double]`
+   `distance=[Double]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $jsonData,
+                      'status_code' => 200
+                  ));`
+ *  **Example response:**  
+ `{"error":false,"content":[{"schedule_id":2,"location_lat":16.324523,"location_long":105.358457,"maxDate":"2017-03-12 19:21:43","distance":10258.953707290686,"driver_name":"tuan","driver_phone":"0969456713"},{"schedule_id":1,"location_lat":15.343267,"location_long":106.123455,"distance":10360.414509312437,"driver_name":"tri","driver_phone":"0964100192"}],"status_code":200}`
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => 'Failed',
+                'status_code' => 404
+            ));`  
+
 
 # [WARNING GROUP]
 **1) Get warning type list**
