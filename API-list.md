@@ -634,4 +634,42 @@ API v1 list:
                 'error' => true,
                 'content' => "Failed",
                 'status_code' => 404
+            ));`  
+
+**3) Searching warning**
+----
+  Search warning by location and radius
+
+* **URL**
+
+  /api/v1/warning/search/{locationLat}/{locationLong}/{distance}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+   **Required:**
+  See URI above
+
+* **Success Response:** 
+  *  **Content:**  
+ `return response()->json(array(
+                      'error' => false,
+                      'content' => $warningList,
+                      'status_code' => 200
+                  ));`
+ 
+* **Error Response:**
+
+  * **Content:**  
+  `return response()->json(array(
+                'error' => true,
+                'content' => "Failed",
+                'status_code' => 404
             ));`
